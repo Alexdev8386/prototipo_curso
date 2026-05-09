@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bolsa laboral | TecMujeres</title>
+    <link rel="icon" href="assets/tecmujeres-icon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="TecMujeres inicio">
+        <img class="brand-icon" src="assets/tecmujeres-icon.svg" alt="" />
+        <span>TecMujeres</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="site-nav" aria-label="Navegación principal">
+        <a href="index.html">Inicio</a>
+        <a href="cursos.html">Cursos</a>
+        <a href="registro.html">Registro</a>
+        <a href="progreso.html">Progreso</a>
+        <a class="active" href="empleo.html">Bolsa laboral</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="page-hero">
+        <p class="eyebrow">Bolsa laboral</p>
+        <h1>Oportunidades para empezar en tecnología</h1>
+        <p>
+          Ofertas pensadas para perfiles junior, practicantes y personas que están construyendo
+          experiencia.
+        </p>
+      </section>
+
+      <section class="section jobs-section">
+        <div class="job-filters" aria-label="Filtros de modalidad">
+          <button class="filter-button active" type="button" data-filter="todas">Todas</button>
+          <button class="filter-button" type="button" data-filter="Remoto">Remoto</button>
+          <button class="filter-button" type="button" data-filter="Presencial">Presencial</button>
+          <button class="filter-button" type="button" data-filter="Híbrido">Híbrido</button>
+        </div>
+
+        <div class="jobs-grid" id="jobsGrid"></div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div>
+        <strong>TecMujeres</strong>
+        <p>Aprendizaje, comunidad y empleo digital para jóvenes peruanas.</p>
+      </div>
+      <a href="registro.html">Actualizar perfil</a>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

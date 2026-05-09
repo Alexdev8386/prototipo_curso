@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cursos | TecMujeres</title>
+    <link rel="icon" href="assets/tecmujeres-icon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="TecMujeres inicio">
+        <img class="brand-icon" src="assets/tecmujeres-icon.svg" alt="" />
+        <span>TecMujeres</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="site-nav" aria-label="Navegación principal">
+        <a href="index.html">Inicio</a>
+        <a class="active" href="cursos.html">Cursos</a>
+        <a href="registro.html">Registro</a>
+        <a href="progreso.html">Progreso</a>
+        <a href="empleo.html">Bolsa laboral</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="page-hero">
+        <p class="eyebrow">Cursos disponibles</p>
+        <h1>Elige una ruta para comenzar</h1>
+        <p>Cursos cortos, claros y aplicados para construir habilidades digitales desde cero.</p>
+      </section>
+
+      <section class="section">
+        <div class="course-grid">
+          <article class="course-card" data-course="Programación básica">
+            <div class="course-icon">01</div>
+            <h3>Programación básica</h3>
+            <p>Aprende lógica, HTML, CSS y JavaScript con ejercicios sencillos y proyectos pequeños.</p>
+            <ul>
+              <li>Fundamentos web</li>
+              <li>Primer portafolio</li>
+              <li>Buenas prácticas</li>
+            </ul>
+            <button class="button small enroll-button" type="button">Inscribirme</button>
+          </article>
+
+          <article class="course-card" data-course="Diseño UX/UI">
+            <div class="course-icon">02</div>
+            <h3>Diseño UX/UI</h3>
+            <p>Conoce investigación de usuarias, wireframes, prototipos y diseño visual para apps.</p>
+            <ul>
+              <li>Mapas de experiencia</li>
+              <li>Prototipos en Figma</li>
+              <li>Pruebas de usabilidad</li>
+            </ul>
+            <button class="button small enroll-button" type="button">Inscribirme</button>
+          </article>
+
+          <article class="course-card" data-course="Herramientas digitales">
+            <div class="course-icon">03</div>
+            <h3>Herramientas digitales</h3>
+            <p>Organiza tareas, analiza datos simples y trabaja mejor con plataformas colaborativas.</p>
+            <ul>
+              <li>Productividad online</li>
+              <li>Hojas de cálculo</li>
+              <li>Trabajo remoto</li>
+            </ul>
+            <button class="button small enroll-button" type="button">Inscribirme</button>
+          </article>
+
+          <article class="course-card" data-course="Habilidades blandas">
+            <div class="course-icon">04</div>
+            <h3>Habilidades blandas</h3>
+            <p>Fortalece tu comunicación, trabajo en equipo y preparación para entrevistas.</p>
+            <ul>
+              <li>CV y LinkedIn</li>
+              <li>Entrevistas</li>
+              <li>Confianza profesional</li>
+            </ul>
+            <button class="button small enroll-button" type="button">Inscribirme</button>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div>
+        <strong>TecMujeres</strong>
+        <p>Aprendizaje, comunidad y empleo digital para jóvenes peruanas.</p>
+      </div>
+      <a href="registro.html">Crear perfil</a>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

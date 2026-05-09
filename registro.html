@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Registro | TecMujeres</title>
+    <link rel="icon" href="assets/tecmujeres-icon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="TecMujeres inicio">
+        <img class="brand-icon" src="assets/tecmujeres-icon.svg" alt="" />
+        <span>TecMujeres</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="site-nav" aria-label="Navegación principal">
+        <a href="index.html">Inicio</a>
+        <a href="cursos.html">Cursos</a>
+        <a class="active" href="registro.html">Registro</a>
+        <a href="progreso.html">Progreso</a>
+        <a href="empleo.html">Bolsa laboral</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="section split-section">
+        <div class="section-heading compact">
+          <p class="eyebrow">Registro de usuarias</p>
+          <h1>Crea tu perfil TecMujeres</h1>
+          <p>
+            Cuéntanos un poco sobre ti para sugerirte cursos y oportunidades alineadas a tus
+            intereses.
+          </p>
+          <div class="info-note">
+            Tu información se guarda solo en este navegador para simular una plataforma real.
+          </div>
+        </div>
+
+        <form class="registration-form" id="registrationForm">
+          <label>
+            Nombre completo
+            <input name="name" type="text" placeholder="Ej. Valeria Quispe" required />
+          </label>
+
+          <div class="form-row">
+            <label>
+              Edad
+              <input name="age" type="number" min="14" max="35" placeholder="20" required />
+            </label>
+            <label>
+              Ciudad
+              <input name="city" type="text" placeholder="Lima, Cusco, Trujillo..." required />
+            </label>
+          </div>
+
+          <label>
+            Correo
+            <input name="email" type="email" placeholder="tu.correo@email.com" required />
+          </label>
+
+          <label>
+            Área de interés
+            <select name="interest" required>
+              <option value="">Selecciona una opción</option>
+              <option>Programación</option>
+              <option>Diseño UX/UI</option>
+              <option>Análisis de datos</option>
+              <option>Marketing digital</option>
+              <option>Soporte técnico</option>
+            </select>
+          </label>
+
+          <label>
+            Experiencia previa en tecnología
+            <textarea
+              name="experience"
+              rows="4"
+              placeholder="Cuéntanos si ya llevaste cursos, hiciste proyectos o estás empezando desde cero"
+            ></textarea>
+          </label>
+
+          <button class="button primary full" type="submit">Guardar mi perfil</button>
+          <p class="form-message" id="formMessage" role="status"></p>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div>
+        <strong>TecMujeres</strong>
+        <p>Aprendizaje, comunidad y empleo digital para jóvenes peruanas.</p>
+      </div>
+      <a href="progreso.html">Ver progreso</a>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Progreso | TecMujeres</title>
+    <link rel="icon" href="assets/tecmujeres-icon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="TecMujeres inicio">
+        <img class="brand-icon" src="assets/tecmujeres-icon.svg" alt="" />
+        <span>TecMujeres</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="site-nav" aria-label="Navegación principal">
+        <a href="index.html">Inicio</a>
+        <a href="cursos.html">Cursos</a>
+        <a href="registro.html">Registro</a>
+        <a class="active" href="progreso.html">Progreso</a>
+        <a href="empleo.html">Bolsa laboral</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="section progress-section">
+        <div class="section-heading">
+          <p class="eyebrow">Seguimiento de progreso</p>
+          <h1>Tu avance de aprendizaje</h1>
+          <p>Revisa tus cursos inscritos, módulos completados y habilidades que ya estás sumando.</p>
+        </div>
+
+        <div class="progress-layout">
+          <aside class="profile-panel">
+            <span class="profile-avatar" id="profileAvatar">TM</span>
+            <h3 id="profileName">Invitada TecMujeres</h3>
+            <p id="profileMeta">Regístrate para personalizar tu panel.</p>
+            <div class="progress-ring" aria-label="Avance general">
+              <span id="progressPercent">35%</span>
+            </div>
+          </aside>
+
+          <div class="progress-panel">
+            <div class="panel-header">
+              <h3>Cursos inscritos</h3>
+              <button class="text-button" id="completeModuleButton" type="button">
+                Completar módulo
+              </button>
+            </div>
+
+            <div class="enrolled-list" id="enrolledList"></div>
+
+            <div class="progress-bars">
+              <div>
+                <span>Módulos completados</span>
+                <strong id="modulesText">7 de 20</strong>
+                <div class="bar"><span id="modulesBar"></span></div>
+              </div>
+              <div>
+                <span>Prácticas entregadas</span>
+                <strong id="tasksText">5 de 12</strong>
+                <div class="bar"><span class="tasks-bar"></span></div>
+              </div>
+            </div>
+
+            <div>
+              <h3>Habilidades aprendidas</h3>
+              <div class="skills-list" id="skillsList"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div>
+        <strong>TecMujeres</strong>
+        <p>Aprendizaje, comunidad y empleo digital para jóvenes peruanas.</p>
+      </div>
+      <a href="empleo.html">Ver empleos</a>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
